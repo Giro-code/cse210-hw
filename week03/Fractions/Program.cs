@@ -4,6 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello World! This is the Fractions Project.");
+     Fraction fraccion = new Fraction();
+Console.WriteLine(fraccion.GetFractionString());
     }
 }
